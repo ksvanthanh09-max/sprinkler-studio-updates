@@ -1,5 +1,5 @@
 {
-    "latest":  "1.4.1",
-    "url":  "https://github.com/ksvanthanh09-max/sprinkler-studio-updates/releases/tag/v1.4.1",
-    "notes":  "Tự cập nhật giao diện có chữ ký; sơ đồ 3D bậc theo cao độ; kiểm tra QCVN 02:2020/BCA trạm bơm; sửa lỗi mạng tùy chỉnh không hội tụ và nhiều lỗi khác"
+    "latest":  "1.4.2",
+    "url":  "https://github.com/ksvanthanh09-max/sprinkler-studio-updates/releases/tag/v1.4.2",
+    "notes":  "Add-in tự đưa menu lên khi mở AutoCAD; bộ cài giao diện mới; hướng dẫn sử dụng cập nhật. Key bản quyền giữ nguyên."
 }
